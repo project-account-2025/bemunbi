@@ -3820,7 +3820,7 @@ body.dark-mode .galeri-img-fallback {
 /* Mobile */
 @media (max-width: 768px) {
     .nav-menu {
-        position: fixed;
+        position: relative;
         top: 0;
         right: -100%;
         width: 80%;
